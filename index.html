@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corporate Employee Directory</title>
+    <link rel="stylesheet" href="emp.css">
+    <script defer src="emp.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Login Page -->
+        <div class="login-container" id="loginPage">
+            <h1>Employee Directory Login</h1>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email">
+                    <div class="error-message" id="emailError"></div>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Enter your password">
+                    <div class="error-message" id="passwordError"></div>
+                </div>
+                <button type="submit" class="login-btn">Login</button>
+                <div class="success-message" id="successMessage">Login Successful! Redirecting...</div>
+            </form>
+        </div>
+
+        <!-- Directory Page -->
+        <div class="directory-container" id="directoryPage">
+            <button class="logout-btn" id="logoutBtn">Logout</button>
+            <div class="directory-header">
+                <h1>Corporate Employee Directory</h1>
+                <div class="controls">
+                    <input 
+                        type="text" 
+                        class="search-input" 
+                        id="searchInput" 
+                        placeholder="Search by name...">
+                    <select class="department-filter" id="departmentFilter">
+                        <option value="All">All Departments</option>
+                    </select>
+                </div>
+            </div>
+            <div class="loading" id="loading">Loading employees...</div>
+            <div class="employee-grid" id="employeeGrid"></div>
+            <div class="no-results" id="noResults">No employees found matching your criteria.</div>
+        </div>
+    </div>
+
+</body>
+</html>
